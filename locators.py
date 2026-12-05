@@ -34,4 +34,6 @@ TODAY_ORDERS_COUNTER = (By.XPATH, "//p[contains(text(), 'Выполнено за
 
 ORDERS_IN_PROGRESS = (By.XPATH, "//ul[contains(@class, 'OrderFeed_orderList__') " "and not(contains(@class, 'OrderFeed_orderListReady__'))]/li")
 
-MODAL_OVERLAY = (By.CSS_SELECTOR, "div.Modal_modal__overlay__x2ZCr")
+MODAL_OVERLAY = (By.CSS_SELECTOR, "div.Modal_modal_overlay__x2ZCr")
+
+ORDERS_READY = (By.XPATH, "//ul[contains(@class, 'OrderFeed_orderListReady__')]/li")

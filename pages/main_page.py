@@ -9,9 +9,9 @@ class MainPage(BasePage):
     @allure.step("Перейти в конструктор")
     def click_constructor(self):
         self.click_element(CONSTRUCTOR_LINK)
-        self.wait.until(lambda driver: driver.current_url == f"{BASE_URL}/")
+        self.wait_for_url(f"{BASE_URL}/")
 
     @allure.step("Перейти в ленту заказов")
     def click_orders_feed(self):
         self.click_element(ORDERS_FEED_LINK)
-        self.wait.until(lambda driver: driver.current_url == FEED_URL)
+        self.wait_for_url(FEED_URL)

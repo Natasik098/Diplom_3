@@ -6,8 +6,7 @@ from selenium.webdriver.firefox.options import Options as FirefoxOptions
 from selenium.webdriver.chrome.options import Options as ChromeOptions
 
 from data import generate_user_data
-
-BASE_URL = "https://stellarburgers.education-services.ru"
+from contains import BASE_URL
 
 @pytest.fixture(params=["chrome", "firefox"])
 def driver(request):
